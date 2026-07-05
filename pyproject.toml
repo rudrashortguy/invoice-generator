@@ -1,0 +1,11 @@
+[project]
+name = "invoice-generator"
+version = "1.0.0"
+description = "PDF invoice generator"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = false
